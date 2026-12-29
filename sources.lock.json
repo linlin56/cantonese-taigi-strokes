@@ -1,0 +1,44 @@
+{
+  "make-me-a-hanzi.jsonl": {
+    "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/graphics.txt",
+    "commit": "bddc96d41bef78427ed0e034e9f7e31d71fd1b92",
+    "sha256": "a28c478b5178e98f67f510b2d52fde08a69dc664654ef43498253b9b764d46ee",
+    "license": "Arphic Public License (graphics.txt), LGPL (dictionary.txt)"
+  },
+  "animcjk-zh-hant.jsonl": {
+    "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/graphicsZhHant.txt",
+    "commit": "5bcfadee2ecdea8f87bea22fef6985017b116191",
+    "sha256": "0ef2ff93d3b9724b6bb12d2d8c805bf075e911bd0c11e69b774339808e02c7c8",
+    "license": "Arphic Public License (graphics), LGPL (dictionaries)"
+  },
+  "animcjk-ja.jsonl": {
+    "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/graphicsJa.txt",
+    "commit": "5bcfadee2ecdea8f87bea22fef6985017b116191",
+    "sha256": "60d53220b3b09935c912a8cf1b7d3ba256af0803b7b0abb3b1bb1ba5f1c3e795",
+    "license": "Arphic Public License (graphics), LGPL (dictionaries)"
+  },
+  "free-hk-kai.ttf": {
+    "url": "https://raw.githubusercontent.com/freehkfonts/freehkkai/534796ffea42d7ad3f225fa167bdbb51ddc883df/Free-HK-Kai_4700-v1.01.ttf",
+    "commit": "534796ffea42d7ad3f225fa167bdbb51ddc883df",
+    "sha256": "f949362df4c3e8d8f2f5e9c6e5932ce3aa4ab3176b3c0bfa61afbb8c7b750ada",
+    "license": "CC BY 4.0"
+  },
+  "tw-kai.ttf": {
+    "url": "https://raw.githubusercontent.com/billy4601/minna-fonts-tomo/e0f132ccb5420a47e243b221b83bdb68f3d96d2f/kai/tw-kai-ttf/TW-Kai-98_1.ttf",
+    "commit": "e0f132ccb5420a47e243b221b83bdb68f3d96d2f",
+    "sha256": "d5e8d7d8743c5cf816bdeb393a443f65105a8130266a04c19560e1d3401b28f0",
+    "license": "Open Government Data License 1.0 (Taiwan) or SIL OFL 1.1"
+  },
+  "tw-kai-ext-b.ttf": {
+    "url": "https://raw.githubusercontent.com/billy4601/minna-fonts-tomo/e0f132ccb5420a47e243b221b83bdb68f3d96d2f/kai/tw-kai-ttf/TW-Kai-Ext-B-98_1.ttf",
+    "commit": "e0f132ccb5420a47e243b221b83bdb68f3d96d2f",
+    "sha256": "e5d0128aa3ebec5a42195970470ef0a178195e12e4dd50e0fb66eccaf8c97ade",
+    "license": "Open Government Data License 1.0 (Taiwan) or SIL OFL 1.1"
+  },
+  "tw-kai-plus.ttf": {
+    "url": "https://raw.githubusercontent.com/billy4601/minna-fonts-tomo/e0f132ccb5420a47e243b221b83bdb68f3d96d2f/kai/tw-kai-ttf/TW-Kai-Plus-98_1.ttf",
+    "commit": "e0f132ccb5420a47e243b221b83bdb68f3d96d2f",
+    "sha256": "9924c3831521ec676f8bd52de6e72aee390e66184cce3646ed5b265c2233d498",
+    "license": "Open Government Data License 1.0 (Taiwan) or SIL OFL 1.1"
+  }
+}

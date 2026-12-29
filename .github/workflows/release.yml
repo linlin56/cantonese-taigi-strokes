@@ -1,0 +1,26 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Publish
+        run: |
+          cp data/graphicsYue.jsonl data/graphicsNan.jsonl .
+          sha256sum graphicsYue.jsonl graphicsNan.jsonl ARPHICPL.TXT NOTICE.md > SHA256SUMS
+          cantonese=$(grep -c '"character"' graphicsYue.jsonl)
+          taigi=$(grep -c '"character"' graphicsNan.jsonl)
+          gh release create "$TAG" graphicsYue.jsonl graphicsNan.jsonl ARPHICPL.TXT NOTICE.md SHA256SUMS \
+            --title "$TAG" --notes "Cantonese: $cantonese characters. Taigi: $taigi characters."

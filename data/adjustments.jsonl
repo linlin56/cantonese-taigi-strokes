@@ -1,0 +1,5 @@
+{"character": "逳", "note": "The part 育 looked too small.", "changes": [{"strokes": [3, 4, 5, 6, 7, 8], "scale": [1.22, 1.0]}, {"strokes": [5, 6, 7, 8], "scale": [1, 0.95], "move": [0, 11]}]}
+{"character": "㧻", "note": "The crossing stroke of 豖 was too long.", "changes": [{"strokes": [9], "scale": [0.82, 0.82], "move": [-2, 4], "from_draft": true}]}
+{"character": "褦", "note": "The strokes 2 and 6 almost touched.", "changes": [{"strokes": [1, 2, 3, 4, 5], "scale": [0.93, 1.0], "move": [-16, 0]}, {"strokes": [6, 7, 8, 9, 10, 11, 12, 13, 14, 15], "scale": [0.98, 1.0], "move": [8, 0]}]}
+{"character": "𨑨", "note": "It was a little smaller than 迌.", "changes": [{"strokes": [1, 2, 3, 4, 5, 6, 7, 8], "scale": [1.07, 1.07]}]}
+{"character": "𫝛", "note": "The part 相 was thinner than 同.", "changes": [{"strokes": [1, 2, 3, 4, 5, 6, 7, 8, 9], "thicker": 5}]}
